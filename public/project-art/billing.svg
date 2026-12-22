@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f0e8ff"/><stop offset="1" stop-color="#b9a5f2"/></linearGradient>
+    <linearGradient id="device" x2="1" y2="1"><stop stop-color="#8f78e4"/><stop offset="1" stop-color="#5136a8"/></linearGradient>
+    <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#6145aa" opacity=".2"/></pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h400v220H0z"/><path fill="url(#dots)" d="M0 0h400v220H0z"/>
+  <circle cx="200" cy="103" r="82" fill="#fff" opacity=".23"/>
+  <ellipse cx="201" cy="190" rx="131" ry="12" fill="#593d9a" opacity=".2"/>
+  <g transform="translate(84 34) rotate(-9 53 75)">
+    <path d="M0 0h105v142l-9-6-9 6-9-6-9 6-9-6-9 6-9-6-9 6-9-6-9 6-8-6z" fill="#fff" stroke="#d4c6f3" stroke-width="2"/>
+    <rect x="17" y="16" width="70" height="7" rx="3" fill="#6549b8"/>
+    <g stroke="#b3a2d9" stroke-width="4" stroke-linecap="round"><path d="M17 37h62M17 49h40M17 65h62M17 77h40M17 96h62"/></g>
+    <path d="M17 111h29m23 0h15" stroke="#6549b8" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(190 53) rotate(8 58 65)">
+    <rect x="4" y="5" width="112" height="130" rx="18" fill="#49327f" opacity=".25"/>
+    <rect width="112" height="130" rx="18" fill="url(#device)"/>
+    <rect x="12" y="13" width="88" height="39" rx="8" fill="#eee9ff"/>
+    <path d="M22 37h43m-43-13h25" stroke="#765bc3" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#c5b6ff"><rect x="14" y="65" width="23" height="17" rx="5"/><rect x="45" y="65" width="23" height="17" rx="5"/><rect x="76" y="65" width="23" height="17" rx="5"/><rect x="14" y="89" width="23" height="17" rx="5"/><rect x="45" y="89" width="23" height="17" rx="5"/><rect x="76" y="89" width="23" height="29" rx="5"/></g>
+  </g>
+</svg>

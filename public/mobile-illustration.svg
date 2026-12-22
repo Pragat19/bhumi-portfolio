@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b6a9ff"/><stop offset=".28" stop-color="#6650c9"/><stop offset=".62" stop-color="#38287b"/><stop offset="1" stop-color="#a690f5"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e9e6ff"/></linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a18bff"/><stop offset=".5" stop-color="#7658ec"/><stop offset="1" stop-color="#4d35c3"/></linearGradient>
+    <linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d1c8ff"/><stop offset=".5" stop-color="#9c88f3"/><stop offset="1" stop-color="#6c52cf"/></linearGradient>
+    <filter id="shadow" x="-50%" y="-35%" width="200%" height="180%"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <ellipse cx="328" cy="424" rx="176" ry="20" fill="#5c43ac" opacity=".23" filter="url(#shadow)"/>
+  <g stroke="#a99af1" opacity=".55">
+    <ellipse cx="320" cy="241" rx="262" ry="125" transform="rotate(-20 320 241)"/>
+    <ellipse cx="320" cy="241" rx="242" ry="110" transform="rotate(-20 320 241)" stroke-dasharray="3 7"/>
+  </g>
+  <g transform="translate(338 55) rotate(13 90 170)">
+    <rect x="4" y="8" width="179" height="345" rx="30" fill="#4d399e" opacity=".3" filter="url(#soft)"/>
+    <rect width="180" height="345" rx="29" fill="url(#edge)"/>
+    <rect x="4" y="3" width="172" height="338" rx="26" fill="url(#back)" stroke="#d6cbff" stroke-width="1.5"/>
+    <rect x="13" y="14" width="57" height="67" rx="17" fill="#8a74dc" stroke="#b6a5ff" stroke-width="2"/>
+    <g fill="#322567" stroke="#b8a8ff" stroke-width="2"><circle cx="29" cy="31" r="10"/><circle cx="53" cy="46" r="10"/><circle cx="29" cy="64" r="10"/></g>
+    <g fill="#7260c3"><circle cx="27" cy="28" r="3"/><circle cx="51" cy="43" r="3"/><circle cx="27" cy="61" r="3"/></g>
+    <path d="m78 177 12-20 12 20-12 19z" fill="#d6ccff" opacity=".7"/>
+  </g>
+  <g transform="translate(144 63) rotate(-11 100 175)">
+    <rect x="5" y="10" width="203" height="359" rx="32" fill="#33216f" opacity=".35" filter="url(#soft)"/>
+    <rect x="0" y="0" width="203" height="359" rx="32" fill="url(#edge)"/>
+    <rect x="4" y="4" width="195" height="350" rx="28" fill="#2a2355"/>
+    <rect x="8" y="8" width="187" height="342" rx="24" fill="url(#screen)"/>
+    <rect x="70" y="12" width="61" height="15" rx="8" fill="#2d245d"/>
+    <g font-family="Arial,sans-serif">
+      <text x="22" y="27" font-size="8" font-weight="bold" fill="#51477d">9:41</text>
+      <path d="M164 23h3v3h-3zm5-3h3v6h-3zm5-3h3v9h-3z" fill="#6e609f"/>
+      <text x="22" y="57" font-size="9" fill="#796c9f">Mobile workspace</text>
+      <text x="22" y="75" font-size="17" font-weight="bold" fill="#30265e">Overview</text>
+      <rect x="21" y="89" width="161" height="104" rx="14" fill="url(#purple)"/>
+      <text x="33" y="107" font-size="8" fill="#e6dfff">Activity summary</text>
+      <text x="33" y="125" font-size="15" font-weight="bold" fill="white">+ 24.8%</text>
+      <path d="M32 171c12 0 12-15 23-12s13 5 22-7 13-5 23-9 13-13 24-11 16 4 23-9 12-9 23-14" stroke="#f1eaff" stroke-width="2.7" stroke-linecap="round"/>
+      <path d="M32 174h138" stroke="#c4b4ff" opacity=".5"/>
+      <text x="22" y="216" font-size="12" font-weight="bold" fill="#372b63">Quick actions</text>
+      <g fill="#fff" stroke="#dcd4fa"><rect x="21" y="227" width="48" height="48" rx="11"/><rect x="77" y="227" width="48" height="48" rx="11"/><rect x="133" y="227" width="48" height="48" rx="11"/></g>
+      <g stroke="#7859e9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="34" y="240" width="22" height="20" rx="4"/><path d="M39 246h12m-12 6h8m45-9 7-4 7 4v12l-7 4-7-4zm52 7h20m-10-10v20"/></g>
+      <text x="22" y="296" font-size="12" font-weight="bold" fill="#372b63">Recent activity</text>
+      <rect x="21" y="306" width="160" height="25" rx="8" fill="#fff"/>
+      <circle cx="34" cy="318" r="6" fill="#d7cbff"/><path d="M46 315h61m-61 6h39" stroke="#a89aca" stroke-width="2.5" stroke-linecap="round"/>
+      <rect x="78" y="338" width="48" height="4" rx="2" fill="#665592"/>
+    </g>
+  </g>
+  <g fill="#8e79ed"><path d="m92 119 3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="m544 287 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><circle cx="112" cy="315" r="4"/><circle cx="518" cy="101" r="4"/></g>
+</svg>

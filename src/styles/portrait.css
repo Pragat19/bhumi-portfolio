@@ -1,0 +1,47 @@
+.portrait-stage {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  min-height: clamp(360px, 34vw, 490px);
+  padding: 20px;
+  overflow: hidden;
+  border: 1px solid #d9cdfb;
+  border-radius: 28px;
+  background: radial-gradient(ellipse at 45% 35%, #faf6ff, #e5dcff 48%, #cbbcf8);
+  box-shadow: 0 16px 40px #6c54b51a, inset 0 1px 0 #ffffffba;
+}
+.portrait-decoration { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.portrait-frame {
+  width: clamp(210px, 20vw, 290px);
+  margin: 0;
+  padding: 9px 9px 0;
+  border: 1px solid #ffffff;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 14px 30px #49318e35, 0 3px 8px #49318e20;
+  animation: portrait-float 6s ease-in-out infinite;
+}
+.portrait-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 15px;
+}
+.portrait-frame figcaption { display: grid; gap: 3px; text-align: center; padding: 13px 5px 15px; }
+.portrait-frame figcaption strong { color: var(--ink); font-size: clamp(19px, 1.7vw, 25px); letter-spacing: -.7px; line-height: 1.15; }
+.portrait-frame figcaption span { color: var(--accent); font-size: 14px; font-weight: 650; }
+@keyframes portrait-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@media (max-width: 760px) {
+  .portrait-stage { min-height: 0; padding: 22px; border-radius: 22px; }
+  .portrait-frame { width: min(58%, 270px); }
+}
+@media (max-width: 420px) {
+  .portrait-frame { width: min(66%, 240px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portrait-frame { animation: none; }
+}

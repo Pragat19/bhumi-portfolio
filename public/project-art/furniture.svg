@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f7e9d7"/><stop offset="1" stop-color="#d4a77e"/></linearGradient>
+    <linearGradient id="sofa" x2="0" y2="1"><stop stop-color="#86a99c"/><stop offset="1" stop-color="#426c62"/></linearGradient>
+    <linearGradient id="seat" x2="1" y2="1"><stop stop-color="#b2cbbd"/><stop offset="1" stop-color="#719486"/></linearGradient>
+    <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#946445" opacity=".2"/></pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h400v220H0z"/><path fill="url(#dots)" d="M0 0h400v220H0z"/>
+  <path d="M0 169h400v51H0z" fill="#c08c63" opacity=".23"/>
+  <ellipse cx="200" cy="193" rx="157" ry="12" fill="#704a35" opacity=".2"/>
+  <g transform="translate(39 29)">
+    <path d="M20 25h5v133h-5z" fill="#806247"/><path d="M8 158h30v5H8z" fill="#806247"/>
+    <path d="M5 8h34l10 30H-5z" fill="#f9e0b2" stroke="#c79863" stroke-width="2"/>
+  </g>
+  <g transform="translate(284 75)">
+    <path d="M15 77h29l-5 25H21z" fill="#a96947"/>
+    <path d="M29 79V23" stroke="#54745d" stroke-width="3"/>
+    <g fill="#638c70"><ellipse cx="20" cy="40" rx="8" ry="18" transform="rotate(-43 20 40)"/><ellipse cx="38" cy="29" rx="8" ry="18" transform="rotate(38 38 29)"/><ellipse cx="26" cy="15" rx="7" ry="15" transform="rotate(-20 26 15)"/></g>
+  </g>
+  <g transform="translate(84 81)">
+    <path d="M14 88h10l-3 20h-6zm157 0h10l-3 20h-6z" fill="#78563e"/>
+    <rect x="13" y="1" width="169" height="73" rx="18" fill="url(#sofa)" stroke="#42685d" stroke-width="2"/>
+    <rect x="20" y="9" width="75" height="51" rx="13" fill="url(#seat)"/>
+    <rect x="99" y="9" width="75" height="51" rx="13" fill="url(#seat)"/>
+    <rect x="5" y="56" width="186" height="35" rx="11" fill="url(#sofa)"/>
+    <rect x="17" y="51" width="78" height="22" rx="8" fill="url(#seat)"/>
+    <rect x="99" y="51" width="78" height="22" rx="8" fill="url(#seat)"/>
+    <rect x="0" y="38" width="23" height="48" rx="10" fill="url(#sofa)"/>
+    <rect x="174" y="38" width="23" height="48" rx="10" fill="url(#sofa)"/>
+    <rect x="29" y="23" width="29" height="29" rx="7" fill="#e1b58b" transform="rotate(-12 44 38)"/>
+  </g>
+</svg>
