@@ -33,7 +33,6 @@ export default function Projects() {
         </div>
       ))}
     </div>
-    <p className="gallery-hint">{reducedMotion ? 'Auto-scroll is off for reduced motion.' : 'Projects scroll automatically. Hover or focus to pause, or use the controls.'}</p>
     <ProjectDetailsDialog project={selected} dialogRef={dialog} onClose={()=>setSelected(null)}/>
   </div></section>;
 }

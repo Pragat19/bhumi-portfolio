@@ -32,7 +32,6 @@
 .project-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 16px; margin-top: auto; }
 .project-actions .text-button { margin-top: 0; }
 .project-art { aspect-ratio: 400 / 220; object-fit: cover; }
-.gallery-hint { color: var(--muted); font-size: 13px; margin-top: 8px; }
 @media (max-width: 1000px) {
   .project-slide { flex-basis: calc((100% - 22px) / 2); }
 }
