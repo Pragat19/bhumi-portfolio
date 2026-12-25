@@ -87,10 +87,13 @@
 .contact-form { padding: 25px; box-shadow: 0 8px 25px #432c7a0b; }
 .contact-form label { display: flex; flex-direction: column; gap: 7px; font-size: 14px; font-weight: 650; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.contact-form > label { margin-top: 15px; }
+.contact-fields { border: 0; padding: 0; margin: 0; min-width: 0; }
+.contact-fields .message-field { margin-top: 15px; }
 .contact-form input, .contact-form textarea { min-width: 0; width: 100%; border: 1px solid #dcd9ea; border-radius: 10px; background: #fbfaff; color: var(--ink); padding: 11px 12px; font-weight: 400; }
 .contact-form textarea { resize: vertical; }
-.contact-form .button { margin-top: 16px; }
+.form-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.form-actions button:disabled { opacity: .6; cursor: wait; }
+.form-error { color: #a42235; }
 .form-status { margin-top: 12px; color: var(--accent-dark); font-size: 14px; line-height: 1.5; }
 @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
 @keyframes enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }

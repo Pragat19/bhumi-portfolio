@@ -9,6 +9,12 @@
     <title>Bhumi Moradiya — Flutter Developer</title>
   </head>
   <body>
+    <!-- Netlify detects this static form at deploy time. Keep fields in sync with Contact.jsx. -->
+    <form name="contact" method="POST" data-netlify="true" hidden>
+      <input name="name" type="text" />
+      <input name="email" type="email" />
+      <textarea name="message"></textarea>
+    </form>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
